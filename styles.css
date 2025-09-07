@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: violet;
+    color: white;
+}
+
+header {
+    background-color: blueviolet;
+    text-align: center;
+    color: wheat;
+}
+
+div {
+    margin-top: 20px;
+    text-align: center;
+}
+
+div > p{
+   display: inline-block;
+   border: 2px solid white;
+   border-radius: 20%;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 20px;
+   text-align: center;
+   padding: 0.5em;
+}
+
+form {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#output {
+    background-color: blueviolet;
+    display: inline-block;
+    font-size: 20px;
+    border: 2px solid white;
+}
+
+main{
+    text-align: center;
+}
